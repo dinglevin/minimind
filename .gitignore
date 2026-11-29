@@ -1,4 +1,14 @@
 __pycache__/
+.venv/
+dataset/*.jsonl
+dataset/.cache/
+dataset/._____temp/
+dataset/.msc
+dataset/.mv
+dataset/.download-verification.json
+dataset/.gitattributes
+dataset/README.md
+dataset/images/
 *.pyc
 .DS_Store
 out
