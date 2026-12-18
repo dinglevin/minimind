@@ -1,6 +1,58 @@
+# Python & Virtual Environments
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+*.swo
 .DS_Store
-out
+
+# Training Outputs, Checkpoints & Model Weights
+out/
+checkpoints/
+*.pth
+*.pt
+*.safetensors
+*.bin
+*.gguf
+*.onnx
+minimind-3/
+minimind-3-moe/
+MiniMind2*/
+
+# Datasets & HuggingFace / ModelScope Caches
+dataset/*.jsonl
+dataset/*.parquet
+dataset/*.csv
+dataset/*.arrow
+dataset/.cache/
+dataset/._____temp/
+dataset/.msc
+dataset/.mv
+dataset/.download-verification.json
+dataset/.gitattributes
+dataset/README.md
+dataset/images/
+
+# Experiment Tracking & Logs (SwanLab / WandB / TensorBoard)
+swanlog/
+swanlab/
+wandb/
+runs/
+logs/
+
+# Upstream Docs & Local Tooling Temp Files
 website/
 docs-minimind/
+the_temp.zip
